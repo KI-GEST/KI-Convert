@@ -5,7 +5,7 @@
 ## Installer Windows (Inno Setup 6)
 
 - Script : `Installer\KiConvertSetup.iss`.
-- Installer généré : `Installer\Output\KiConvertSetup-v2.e.exe` (inclut `KiConvert.exe`, `tools\pandoc.exe` et ce README). Le mode IA local télécharge llama.cpp et le modèle GGUF à la demande depuis l'application (Internet requis une seule fois).
+- Installer généré : `Installer\Output\KiConvertSetup-v2.f.exe` (inclut `KiConvert.exe`, `tools\pandoc.exe`, `tools\nssm.exe` et ce README). Le setup installe le service Windows `KiConvertAI` **en démarrage manuel, sans aucun téléchargement** ; aucun autre service llama/Ollama n'est modifié. L'utilisateur choisit ensuite dans l'onglet AI de télécharger les fichiers IA et d'activer le service (Internet requis une seule fois).
 - Recompilation : `ISCC.exe Installer\KiConvertSetup.iss` (ISCC 6.7.3 présent sur le poste).
 - Langue de l'installateur : français ; raccourci Démarrage, icône Bureau facultative, désinstallation incluse.
 
@@ -14,7 +14,7 @@
 - Un fichier `update.json` est publié à la racine du dépôt ; il indique la dernière version, l'URL du **delta** (ZIP contenant uniquement le nouveau `KiConvert.exe`) et son empreinte SHA-256.
 - Au démarrage, KiConvert vérifie ce fichier. Si une version plus récente existe, un bouton **⬆ Mise à jour** apparaît dans l'en-tête. Le bouton **Vérifier les mises à jour** de l'onglet Aide permet aussi de la déclencher manuellement.
 - Après confirmation, l'application télécharge le delta, vérifie son intégrité, puis lance un script qui remplace `KiConvert.exe` **après fermeture de l'application** et redémarre KiConvert. Une élévation Windows peut être demandée si l'application est installée dans `Program Files`.
-- Le delta ne touche **ni** aux modèle et fichiers IA locaux, **ni** aux paramètres.
+- Le delta ne touche **ni** au service `KiConvertAI`, **ni** aux modèle et fichiers IA locaux, **ni** aux paramètres. Lors d'une réinstallation complète, un service `KiConvertAI` existant est reconfiguré sur place, sans suppression.
 - Journal de mise à jour : `%LOCALAPPDATA%\KiConvert\update.log`.
 
 ## Interface (v2)
@@ -34,7 +34,7 @@
 En plus de l'orthographe, quelques **règles de grammaire françaises** sont appliquées : `ve` → `veux`, préposition `a` → `à` après un verbe de déplacement, ajout de l'article `la` devant les noms féminins singuliers (`banque`, `maison`, `école`…), majuscule initiale et point final. Exemple : `je ve aller a banque` → `Je veux aller à la banque.`
 
 - **AI (DeepSeek)** : page de chat avec historique, bulles utilisateur/assistant, raccourci **Ctrl+I**, boutons **Envoyer**, **Effacer**, **Copier la réponse** et **Tester**. Trois fournisseurs compatibles OpenAI sont proposés :
-  - **Local léger (recommandé, gratuit)** : lors de l'installation de KiConvert, le setup télécharge le binaire CPU `llama.cpp` (**24 Mo**), le modèle `DeepSeek-R1-Distill-Qwen-1.5B-Q4_K_M.gguf` (**1,12 Go**) et NSSM (**352 Ko**), puis crée et démarre le service Windows **KiConvertAI** en démarrage automatique. **Aucune fenêtre à garder ouverte**, aucune élévation supplémentaire : le setup dispose déjà des droits administrateur. Une connexion Internet est nécessaire pendant l'installation ; ensuite tout fonctionne hors ligne sur `http://127.0.0.1:8080/v1`. Aucun GPU, aucun compte, aucune donnée envoyée en ligne. Fichiers installés dans le dossier de KiConvert (`AI\`). Modèle : `deepseek-r1-1.5b`. Les boutons **Arrêter le service** et **Fenêtre (secours)** permettent respectivement de l'arrêter ou de relancer le serveur sans service en dépannage. Journal d'installation : `%LOCALAPPDATA%\KiConvert\install-ai.log`.
+  - **Local léger (recommandé, gratuit)** : le setup installe le service Windows `KiConvertAI` en démarrage manuel, **sans télécharger llama.cpp ni le modèle**. Dans l'onglet AI, le bouton **Télécharger et activer l'IA locale** télécharge le binaire CPU `llama.cpp` (**24 Mo**) et le modèle `DeepSeek-R1-Distill-Qwen-1.5B-Q4_K_M.gguf` (**1,12 Go**) si l'utilisateur le souhaite, puis active le service qui expose `http://127.0.0.1:8080/v1` **sans fenêtre**. Une connexion Internet est nécessaire pour ce premier téléchargement ; ensuite tout fonctionne hors ligne. Aucun GPU, aucun compte, aucune donnée envoyée en ligne. Fichiers installés dans `AI\` à côté de `KiConvert.exe` (ou `%LOCALAPPDATA%\KiConvert\AI` en version portable). Modèle : `deepseek-r1-1.5b`. Journal : `%LOCALAPPDATA%\KiConvert\install-ai.log`.
   - **Ollama (local, gratuit)** : reste disponible pour ceux qui le possèdent (`ollama run deepseek-r1:1.5b`, `http://localhost:11434/v1`). L'installation pèse ~2 Go : le mode Local léger est préférable.
   - **OpenRouter (en ligne)** : renseignez une clé API et un modèle. Les modèles marqués `:free` sont gratuits lorsqu'ils sont disponibles ; sinon les crédits du compte s'appliquent. La clé est chiffrée avec DPAPI dans `%AppData%\ConvertisseurTraducteur\openrouter.key`.
   - Le fournisseur, l'URL, le modèle et la clé sont enregistrés via **Enregistrer**. Entrée envoie le message, Maj+Entrée ajoute une ligne. Le bouton **Aide** affiche la procédure du mode sélectionné. Le bouton **Tester** vérifie la connexion avant de discuter.
@@ -50,7 +50,7 @@ En plus de l'orthographe, quelques **règles de grammaire françaises** sont app
 
 ## Informations de développement
 
-- Version affichée : **2.e**.
+- Version affichée : **2.f**.
 - Développeur : **KI-Commercial**.
 - Contact : **ki-commercial@outlook.com**.
 - Téléphone / WhatsApp : **+216 29 952 720**.
