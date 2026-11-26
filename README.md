@@ -2,27 +2,10 @@
 
 > Convertissez, traduisez, simplifiez.
 
-## Mise en place sur D:\
-
-1. Décompressez l'archive dans `D:\ConvertisseurTraducteur\`.
-2. L'icône `Resources\app.ico` est fournie (16 à 256 px). Pour la régénérer depuis un PNG :
-   `magick icone.png -define icon:auto-resize=256,128,64,48,32,16 Resources\app.ico`
-3. Pandoc 3.14 est fourni dans `tools\pandoc.exe` (copié dans le dossier publié).
-4. Ouvrez `ConvertisseurTraducteur.csproj` dans Visual Studio 2022 (charge de travail « Développement desktop .NET ») et lancez avec F5.
-5. Packages NuGet : DocumentFormat.OpenXml 3.5.1, PdfPig 0.1.16, System.Security.Cryptography.ProtectedData 8.0.0, NPOI 2.8.1 (lecture des classeurs XLS/XLSX, licence OSMF acceptée dans le projet). Cible : `net8.0-windows10.0.19041.0` (API OCR Windows).
-
-## Publier le .exe
-
-```powershell
-dotnet publish -c Release -r win-x64 --self-contained true
-```
-
-Le chemin de publication est conservé : `bin\Release\net8.0-windows\win-x64\publish\`. L'exécutable s'appelle désormais `KiConvert.exe`.
-
 ## Installer Windows (Inno Setup 6)
 
 - Script : `Installer\KiConvertSetup.iss`.
-- Installer généré : `Installer\Output\KiConvertSetup-v2.c.exe` (inclut `KiConvert.exe`, `tools\pandoc.exe` et ce README).
+- Installer généré : `Installer\Output\KiConvertSetup-v2.d.exe` (inclut `KiConvert.exe`, `tools\pandoc.exe` et ce README). Pendant l'installation, il télécharge aussi llama.cpp, le modèle GGUF et NSSM, puis installe le service `KiConvertAI` (Internet requis une seule fois).
 - Recompilation : `ISCC.exe Installer\KiConvertSetup.iss` (ISCC 6.7.3 présent sur le poste).
 - Langue de l'installateur : français ; raccourci Démarrage, icône Bureau facultative, désinstallation incluse.
 
@@ -43,7 +26,7 @@ Le chemin de publication est conservé : `bin\Release\net8.0-windows\win-x64\pub
 En plus de l'orthographe, quelques **règles de grammaire françaises** sont appliquées : `ve` → `veux`, préposition `a` → `à` après un verbe de déplacement, ajout de l'article `la` devant les noms féminins singuliers (`banque`, `maison`, `école`…), majuscule initiale et point final. Exemple : `je ve aller a banque` → `Je veux aller à la banque.`
 
 - **AI (DeepSeek)** : page de chat avec historique, bulles utilisateur/assistant, raccourci **Ctrl+I**, boutons **Envoyer**, **Effacer**, **Copier la réponse** et **Tester**. Trois fournisseurs compatibles OpenAI sont proposés :
-  - **Local léger (recommandé, gratuit)** : binaire CPU `llama.cpp` (**24 Mo**) et modèle `DeepSeek-R1-Distill-Qwen-1.5B-Q4_K_M.gguf` (**1,12 Go**) téléchargés une seule fois via le bouton **Installer / démarrer le service**. Le serveur est géré par le service Windows **KiConvertAI** (NSSM, 352 Ko), en démarrage automatique avec Windows et **sans fenêtre à garder ouverte**, sur `http://127.0.0.1:8080/v1`. Aucun GPU, aucun compte, aucune donnée envoyée en ligne. Fichiers dans `%LOCALAPPDATA%\KiConvert\AI`. Modèle : `deepseek-r1-1.5b`. Les boutons **Arrêter le service** et **Fenêtre (secours)** permettent respectivement de l'arrêter ou de lancer le serveur sans service si l'élévation Windows est refusée.
+  - **Local léger (recommandé, gratuit)** : lors de l'installation de KiConvert, le setup télécharge le binaire CPU `llama.cpp` (**24 Mo**), le modèle `DeepSeek-R1-Distill-Qwen-1.5B-Q4_K_M.gguf` (**1,12 Go**) et NSSM (**352 Ko**), puis crée et démarre le service Windows **KiConvertAI** en démarrage automatique. **Aucune fenêtre à garder ouverte**, aucune élévation supplémentaire : le setup dispose déjà des droits administrateur. Une connexion Internet est nécessaire pendant l'installation ; ensuite tout fonctionne hors ligne sur `http://127.0.0.1:8080/v1`. Aucun GPU, aucun compte, aucune donnée envoyée en ligne. Fichiers installés dans le dossier de KiConvert (`AI\`). Modèle : `deepseek-r1-1.5b`. Les boutons **Arrêter le service** et **Fenêtre (secours)** permettent respectivement de l'arrêter ou de relancer le serveur sans service en dépannage. Journal d'installation : `%LOCALAPPDATA%\KiConvert\install-ai.log`.
   - **Ollama (local, gratuit)** : reste disponible pour ceux qui le possèdent (`ollama run deepseek-r1:1.5b`, `http://localhost:11434/v1`). L'installation pèse ~2 Go : le mode Local léger est préférable.
   - **OpenRouter (en ligne)** : renseignez une clé API et un modèle. Les modèles marqués `:free` sont gratuits lorsqu'ils sont disponibles ; sinon les crédits du compte s'appliquent. La clé est chiffrée avec DPAPI dans `%AppData%\ConvertisseurTraducteur\openrouter.key`.
   - Le fournisseur, l'URL, le modèle et la clé sont enregistrés via **Enregistrer**. Entrée envoie le message, Maj+Entrée ajoute une ligne. Le bouton **Aide** affiche la procédure du mode sélectionné. Le bouton **Tester** vérifie la connexion avant de discuter.
@@ -59,7 +42,7 @@ En plus de l'orthographe, quelques **règles de grammaire françaises** sont app
 
 ## Informations de développement
 
-- Version affichée : **2.c**.
+- Version affichée : **2.d**.
 - Développeur : **KI-Commercial**.
 - Contact : **ki-commercial@outlook.com**.
 - Téléphone / WhatsApp : **+216 29 952 720**.
