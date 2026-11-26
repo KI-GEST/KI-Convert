@@ -1,9 +1,18 @@
 {
-    "version":  "2.f",
-    "tag":  "v2.f",
+    "version":  "2.g",
+    "tag":  "v2.g",
     "date":  "2026-11-26",
-    "notes":  "Mise a jour 2.f : le service KiConvertAI est installe sans telechargement, l activation IA est au choix de l utilisateur.",
-    "fileName":  "KiConvert.exe",
-    "url":  "https://github.com/KI-GEST/KI-Convert/releases/download/v2.f/KiConvert-delta-v2.f.zip",
-    "sha256":  "16B1CC346A637A295049EEA28D5F581B946AB358F44FD536F5EA47974E9B1B6A"
+    "notes":  "Mise a jour 2.g : desinstallation propre, rollback, delta multi-fichiers, version centralisee.",
+    "url":  "https://github.com/KI-GEST/KI-Convert/releases/download/v2.g/KiConvert-delta-v2.g.zip",
+    "sha256":  "70FE6495A18CD1C886D926DB30EE078515C73FCB43ADC0107AB956A2BB1E1948",
+    "files":  [
+                  {
+                      "sha256":  "86F490CFAF93466B11F2385CD98B7B76A918F75F3CC32D7B74163B5003E264C2",
+                      "name":  "KiConvert.exe"
+                  },
+                  {
+                      "sha256":  "6817A9D4D5E0476C0E8CF310DAF679297AAF7C4CD9264FE0CCBDD8B3F5137D59",
+                      "name":  "README.md"
+                  }
+              ]
 }
