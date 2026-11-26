@@ -1,0 +1,9 @@
+{
+    "version":  "2.e",
+    "tag":  "v2.e",
+    "date":  "2026-11-26",
+    "notes":  "Mise a jour 2.e : systeme de mise a jour depuis GitHub, service IA installe par le setup.",
+    "fileName":  "KiConvert.exe",
+    "url":  "https://github.com/KI-GEST/KI-Convert/releases/download/v2.e/KiConvert-delta-v2.e.zip",
+    "sha256":  "222DB1624CC78F80FAF10D91540706A08AAB2A5B46DDF3B3677A03B3B3671E19"
+}
