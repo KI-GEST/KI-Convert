@@ -5,9 +5,17 @@
 ## Installer Windows (Inno Setup 6)
 
 - Script : `Installer\KiConvertSetup.iss`.
-- Installer généré : `Installer\Output\KiConvertSetup-v2.d.exe` (inclut `KiConvert.exe`, `tools\pandoc.exe` et ce README). Pendant l'installation, il télécharge aussi llama.cpp, le modèle GGUF et NSSM, puis installe le service `KiConvertAI` (Internet requis une seule fois).
+- Installer généré : `Installer\Output\KiConvertSetup-v2.e.exe` (inclut `KiConvert.exe`, `tools\pandoc.exe` et ce README). Le mode IA local télécharge llama.cpp et le modèle GGUF à la demande depuis l'application (Internet requis une seule fois).
 - Recompilation : `ISCC.exe Installer\KiConvertSetup.iss` (ISCC 6.7.3 présent sur le poste).
 - Langue de l'installateur : français ; raccourci Démarrage, icône Bureau facultative, désinstallation incluse.
+
+## Mises à jour depuis GitHub
+
+- Un fichier `update.json` est publié à la racine du dépôt ; il indique la dernière version, l'URL du **delta** (ZIP contenant uniquement le nouveau `KiConvert.exe`) et son empreinte SHA-256.
+- Au démarrage, KiConvert vérifie ce fichier. Si une version plus récente existe, un bouton **⬆ Mise à jour** apparaît dans l'en-tête. Le bouton **Vérifier les mises à jour** de l'onglet Aide permet aussi de la déclencher manuellement.
+- Après confirmation, l'application télécharge le delta, vérifie son intégrité, puis lance un script qui remplace `KiConvert.exe` **après fermeture de l'application** et redémarre KiConvert. Une élévation Windows peut être demandée si l'application est installée dans `Program Files`.
+- Le delta ne touche **ni** aux modèle et fichiers IA locaux, **ni** aux paramètres.
+- Journal de mise à jour : `%LOCALAPPDATA%\KiConvert\update.log`.
 
 ## Interface (v2)
 
@@ -42,7 +50,7 @@ En plus de l'orthographe, quelques **règles de grammaire françaises** sont app
 
 ## Informations de développement
 
-- Version affichée : **2.d**.
+- Version affichée : **2.e**.
 - Développeur : **KI-Commercial**.
 - Contact : **ki-commercial@outlook.com**.
 - Téléphone / WhatsApp : **+216 29 952 720**.
