@@ -1,17 +1,17 @@
 {
-    "version":  "2.g",
-    "tag":  "v2.g",
-    "date":  "2026-11-26",
-    "notes":  "Mise a jour 2.g : desinstallation propre, rollback, delta multi-fichiers, version centralisee.",
-    "url":  "https://github.com/KI-GEST/KI-Convert/releases/download/v2.g/KiConvert-delta-v2.g.zip",
-    "sha256":  "70FE6495A18CD1C886D926DB30EE078515C73FCB43ADC0107AB956A2BB1E1948",
+    "version":  "2.h",
+    "tag":  "v2.h",
+    "date":  "2026-11-27",
+    "notes":  "Installateur v2.h avec le logo corrige ; EXE et setup signes (certificat auto-signe local) ; verification des mises a jour toutes les 30 minutes ; affichage du quoi de neuf ; tests d integration du rollback et de la desinstallation.",
+    "url":  "https://github.com/KI-GEST/KI-Convert/releases/download/v2.h/KiConvert-delta-v2.h.zip",
+    "sha256":  "A9E768095E7D00FC34FD5C2049499BB9659AFE8BED4817C52B6FBE3A458D0A4A",
     "files":  [
                   {
-                      "sha256":  "86F490CFAF93466B11F2385CD98B7B76A918F75F3CC32D7B74163B5003E264C2",
+                      "sha256":  "D3C2277972D348E407F551FE91DA16BAEF452061584D8B34D82763401D5BBED0",
                       "name":  "KiConvert.exe"
                   },
                   {
-                      "sha256":  "6817A9D4D5E0476C0E8CF310DAF679297AAF7C4CD9264FE0CCBDD8B3F5137D59",
+                      "sha256":  "6A9BBE9CC298F117F8A41D5A5CADED0A6446205632A5348EC9F19F967DEA7891",
                       "name":  "README.md"
                   }
               ]

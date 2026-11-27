@@ -26,6 +26,10 @@ KiConvert est un logiciel Windows tout-en-un pour travailler vos documents et vo
 
 KiConvert est **gratuit**, sans abonnement et sans publicité. La conversion, l’orthographe, la reformulation et le chat IA local ne nécessitent aucun compte. Internet n’est utile que pour la traduction en ligne et le premier téléchargement du modèle IA local.
 
+## Téléchargement
+
+Téléchargez le dernier installateur Windows (`KiConvertSetup-v….exe`) sur la [page des releases GitHub](https://github.com/KI-GEST/KI-Convert/releases/latest).
+
 ## Sécurité
 
 - Logiciel **analysé avec Kaspersky**.
