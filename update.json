@@ -1,13 +1,13 @@
 {
-    "version":  "2.i",
-    "tag":  "v2.i",
+    "version":  "2.j",
+    "tag":  "v2.j",
     "date":  "2026-11-27",
     "notes":  " Correction du menu contextuel : les entrees pointaient vers l ancien executable. Repair automatique au demarrage, libelles et icones KiConvert, ouverture du menu circulaire avec --radial.",
-    "url":  "https://github.com/KI-GEST/KI-Convert/releases/download/v2.i/KiConvert-delta-v2.i.zip",
-    "sha256":  "DE9E7E78FF7B336BD432BD13BC0CE32859C34501FF8A28C0E291D205A5A046F1",
+    "url":  "https://github.com/KI-GEST/KI-Convert/releases/download/v2.j/KiConvert-delta-v2.j.zip",
+    "sha256":  "3507A0C7AD88B302D299BC03A64AFC07C91644555BDFFADC58ED27B24A86809F",
     "files":  [
                   {
-                      "sha256":  "867C41CC842305CAF0621BC034DBF29C6ADB2E87B9F81054A737D9325B5219AD",
+                      "sha256":  "7B79F29A71A6A03AF2FBF46A47953A2699A147D40D319F70E19B5107929A9C16",
                       "name":  "KiConvert.exe"
                   },
                   {
