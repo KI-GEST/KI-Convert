@@ -1,13 +1,13 @@
 {
-    "version":  "2.h",
-    "tag":  "v2.h",
+    "version":  "2.i",
+    "tag":  "v2.i",
     "date":  "2026-11-27",
-    "notes":  "Installateur v2.h avec le logo corrige ; EXE et setup signes (certificat auto-signe local) ; verification des mises a jour toutes les 30 minutes ; affichage du quoi de neuf ; tests d integration du rollback et de la desinstallation.",
-    "url":  "https://github.com/KI-GEST/KI-Convert/releases/download/v2.h/KiConvert-delta-v2.h.zip",
-    "sha256":  "A9E768095E7D00FC34FD5C2049499BB9659AFE8BED4817C52B6FBE3A458D0A4A",
+    "notes":  " Correction du menu contextuel : les entrees pointaient vers l ancien executable. Repair automatique au demarrage, libelles et icones KiConvert, ouverture du menu circulaire avec --radial.",
+    "url":  "https://github.com/KI-GEST/KI-Convert/releases/download/v2.i/KiConvert-delta-v2.i.zip",
+    "sha256":  "DE9E7E78FF7B336BD432BD13BC0CE32859C34501FF8A28C0E291D205A5A046F1",
     "files":  [
                   {
-                      "sha256":  "D3C2277972D348E407F551FE91DA16BAEF452061584D8B34D82763401D5BBED0",
+                      "sha256":  "867C41CC842305CAF0621BC034DBF29C6ADB2E87B9F81054A737D9325B5219AD",
                       "name":  "KiConvert.exe"
                   },
                   {
