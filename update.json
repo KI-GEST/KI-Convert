@@ -1,13 +1,13 @@
 {
-    "version":  "2.o",
-    "tag":  "v2.o",
+    "version":  "2.p",
+    "tag":  "v2.p",
     "date":  "2026-11-30",
-    "notes":  "Mise a jour fiabilisée : relecture du manifeste avant téléchargement, plus de 404 sur une ancienne annonce mémorisée.",
-    "url":  "https://github.com/KI-GEST/KI-Convert/releases/download/v2.o/KiConvert-delta-v2.o.zip",
-    "sha256":  "33EBE20BA1BE5AD0E90FD0D4C34D72D20F87F1A8580D1DE9086AB8626B58B7B2",
+    "notes":  "Service AI : correction automatique du chemin nssm.exe apres deplacement de KiConvert (ex. Program Files x86 vers D:\\\\KiConvert).",
+    "url":  "https://github.com/KI-GEST/KI-Convert/releases/download/v2.p/KiConvert-delta-v2.p.zip",
+    "sha256":  "E4F4030AC0689353DB0327DD46DF7249E55362D4FE41C96CBEE274020FFE931A",
     "files":  [
                   {
-                      "sha256":  "00549EB4985481D04EB6BB6EFA1423C0CF826140C4871C785CE9E77F87A5A919",
+                      "sha256":  "377CF6ACF225871AE7524EB35E7A1F3DCB7028591ABDDA4103410DE825B75432",
                       "name":  "KiConvert.exe"
                   },
                   {
