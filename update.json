@@ -1,13 +1,13 @@
 {
-    "version":  "2.q",
-    "tag":  "v2.q",
+    "version":  "2.r",
+    "tag":  "v2.r",
     "date":  "2026-11-30",
-    "notes":  "Page Reformuler dans la barre laterale, menu de styles corrige, reformulations locales et detection du service KiConvertAI.",
-    "url":  "https://github.com/KI-GEST/KI-Convert/releases/download/v2.q/KiConvert-delta-v2.q.zip",
-    "sha256":  "45AF6064681138EC1EE000881C015F97F5C06CA5BB827244670A639CF585BEDC",
+    "notes":  "Notification de mise a jour corrigee : lecture du manifeste via l API GitHub et popup affichee au demarrage.",
+    "url":  "https://github.com/KI-GEST/KI-Convert/releases/download/v2.r/KiConvert-delta-v2.r.zip",
+    "sha256":  "FCA4F9D3F2129DAD1AD0BCC448F06F43EB11484132A5ED024D97D417A976744A",
     "files":  [
                   {
-                      "sha256":  "A18EF2EAE3802F202C3FD4FDEBDEBAC9EDCA9C22BAD631D9C247DACA6731B643",
+                      "sha256":  "AA99C23BEBC0AD4090F2781B5446C1986F4F5C48191DC9B0B4E3925E48C7018A",
                       "name":  "KiConvert.exe"
                   },
                   {
