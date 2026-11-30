@@ -1,13 +1,13 @@
 {
-    "version":  "2.l",
-    "tag":  "v2.l",
+    "version":  "2.m",
+    "tag":  "v2.m",
     "date":  "2026-11-30",
-    "notes":  "Design du menu Reformuler ameliore : carte arrondie, ombre douce, survol violet et animation discrete. Les quatre modes restent disponibles.",
-    "url":  "https://github.com/KI-GEST/KI-Convert/releases/download/v2.l/KiConvert-delta-v2.l.zip",
-    "sha256":  "EEC383170E52DEA756C57B8119D9DE0EA0E257E0695811F6FDCB4FAD4E59901D",
+    "notes":  "Menu Reformuler finalise : fond degrade violet clair, texte foncé, survol violet et quatre modes disponibles.",
+    "url":  "https://github.com/KI-GEST/KI-Convert/releases/download/v2.m/KiConvert-delta-v2.m.zip",
+    "sha256":  "47DA2E233D5603CCEC5850CBA651CB79193251A71933BC2BA00F453EB74332A7",
     "files":  [
                   {
-                      "sha256":  "D38E81F5B6E91E30BE484B57FA785D87148FC45E3AE433592453CFE4A76F2B6E",
+                      "sha256":  "96027692D8DAEA53B78F32317F759522389453C066F0FF83845B5C9AC88C466F",
                       "name":  "KiConvert.exe"
                   },
                   {
