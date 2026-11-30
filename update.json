@@ -1,13 +1,13 @@
 {
-    "version":  "2.n",
-    "tag":  "v2.n",
+    "version":  "2.o",
+    "tag":  "v2.o",
     "date":  "2026-11-30",
-    "notes":  "Libelles du menu Reformuler en noir, fond violet clair, survol violet, quatre modes disponibles.",
-    "url":  "https://github.com/KI-GEST/KI-Convert/releases/download/v2.n/KiConvert-delta-v2.n.zip",
-    "sha256":  "B207330414B52D233F9FA640684CA502C13977D7756C35727C41DE449B081D34",
+    "notes":  "Mise a jour fiabilisée : relecture du manifeste avant téléchargement, plus de 404 sur une ancienne annonce mémorisée.",
+    "url":  "https://github.com/KI-GEST/KI-Convert/releases/download/v2.o/KiConvert-delta-v2.o.zip",
+    "sha256":  "33EBE20BA1BE5AD0E90FD0D4C34D72D20F87F1A8580D1DE9086AB8626B58B7B2",
     "files":  [
                   {
-                      "sha256":  "C7AB64624B35F7FF6161BA3437CAE3125D0FC5BFDC41EA46794557BFC79DD70D",
+                      "sha256":  "00549EB4985481D04EB6BB6EFA1423C0CF826140C4871C785CE9E77F87A5A919",
                       "name":  "KiConvert.exe"
                   },
                   {
