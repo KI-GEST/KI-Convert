@@ -1,13 +1,13 @@
 {
-    "version":  "2.r",
-    "tag":  "v2.r",
+    "version":  "2.s",
+    "tag":  "v2.s",
     "date":  "2026-11-30",
-    "notes":  "Notification de mise a jour corrigee : lecture du manifeste via l API GitHub et popup affichee au demarrage.",
-    "url":  "https://github.com/KI-GEST/KI-Convert/releases/download/v2.r/KiConvert-delta-v2.r.zip",
-    "sha256":  "FCA4F9D3F2129DAD1AD0BCC448F06F43EB11484132A5ED024D97D417A976744A",
+    "notes":  "Reformuler IA : reponse courte sans raisonnement et repli automatique sur les regles locales si le modele renvoie une copie ou une reponse vide.",
+    "url":  "https://github.com/KI-GEST/KI-Convert/releases/download/v2.s/KiConvert-delta-v2.s.zip",
+    "sha256":  "220AD34249FE52F3430DC91030260783DBC7929B651896632E1761B113918F2C",
     "files":  [
                   {
-                      "sha256":  "AA99C23BEBC0AD4090F2781B5446C1986F4F5C48191DC9B0B4E3925E48C7018A",
+                      "sha256":  "170417DD80735FAE332F74821B0FF132E052E15E3827697292AA1DFC4EC4B15F",
                       "name":  "KiConvert.exe"
                   },
                   {
