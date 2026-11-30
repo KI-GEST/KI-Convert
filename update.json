@@ -1,13 +1,13 @@
 {
-    "version":  "2.k",
-    "tag":  "v2.k",
+    "version":  "2.l",
+    "tag":  "v2.l",
     "date":  "2026-11-30",
-    "notes":  "Menu de reformulement au clic du bouton : Standard, Plus fluide, Plus concis, Plus formel. Toujours local, gratuit et hors ligne.",
-    "url":  "https://github.com/KI-GEST/KI-Convert/releases/download/v2.k/KiConvert-delta-v2.k.zip",
-    "sha256":  "4F2EFF42E518E6FF3EA26F42182BE58328BC9214F635B596F8BEAFC09E05D009",
+    "notes":  "Design du menu Reformuler ameliore : carte arrondie, ombre douce, survol violet et animation discrete. Les quatre modes restent disponibles.",
+    "url":  "https://github.com/KI-GEST/KI-Convert/releases/download/v2.l/KiConvert-delta-v2.l.zip",
+    "sha256":  "EEC383170E52DEA756C57B8119D9DE0EA0E257E0695811F6FDCB4FAD4E59901D",
     "files":  [
                   {
-                      "sha256":  "62D3E4C21CBF2F2143B3C2153250E08E9A872C9EBD6450C8AFB4716512AEE5CD",
+                      "sha256":  "D38E81F5B6E91E30BE484B57FA785D87148FC45E3AE433592453CFE4A76F2B6E",
                       "name":  "KiConvert.exe"
                   },
                   {
