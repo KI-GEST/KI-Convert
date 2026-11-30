@@ -1,8 +1,12 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/KI-GEST/KI-Convert/main/docs/logo.png" alt="Logo KiConvert" width="160"/>
 </p>
+<p align="center"> KiConvert</p>
+<p align="center">
+<img width="1026" height="673" alt="image" src="https://github.com/user-attachments/assets/9ddc0468-a392-4c09-a0fa-664e39b85188" />
+</p>
 
-# KiConvert
+
 
 > Convertissez, traduisez, simplifiez.
 
