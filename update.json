@@ -1,13 +1,13 @@
 {
-    "version":  "2.s",
-    "tag":  "v2.s",
-    "date":  "2026-11-30",
-    "notes":  "Reformuler IA : reponse courte sans raisonnement et repli automatique sur les regles locales si le modele renvoie une copie ou une reponse vide.",
-    "url":  "https://github.com/KI-GEST/KI-Convert/releases/download/v2.s/KiConvert-delta-v2.s.zip",
-    "sha256":  "220AD34249FE52F3430DC91030260783DBC7929B651896632E1761B113918F2C",
+    "version":  "2.t",
+    "tag":  "v2.t",
+    "date":  "2026-12-02",
+    "notes":  "Nouvel onglet Images : recherche d images via Pixabay avec cle API stockee localement (DPAPI).",
+    "url":  "https://github.com/KI-GEST/KI-Convert/releases/download/v2.t/KiConvert-delta-v2.t.zip",
+    "sha256":  "CAE016354DF3FBAC7DBDADBF4594565B27AF9216337A67B1DD6B17B82EE10E21",
     "files":  [
                   {
-                      "sha256":  "170417DD80735FAE332F74821B0FF132E052E15E3827697292AA1DFC4EC4B15F",
+                      "sha256":  "EBC354300CE5052760947D1C072897664D70641F33F85A667FD2DF64C0C92EFF",
                       "name":  "KiConvert.exe"
                   },
                   {
