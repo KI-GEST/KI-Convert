@@ -3,7 +3,9 @@
 </p>
 
 # KiConvert
-
+<p align="center">
+<img width="1026" height="673" alt="image" src="https://github.com/user-attachments/assets/1242bc05-35a7-4672-8241-2dea40bc7ef7" />
+</p>
 > Convertissez, traduisez, simplifiez.
 
 KiConvert est un logiciel Windows tout-en-un pour travailler vos documents et vos textes, sans abonnement et sans publicité.
