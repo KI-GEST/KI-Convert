@@ -1,13 +1,13 @@
 {
-    "version":  "2.t",
-    "tag":  "v2.t",
+    "version":  "2.u",
+    "tag":  "v2.u",
     "date":  "2026-12-02",
-    "notes":  "Nouvel onglet Images : recherche d images via Pixabay avec cle API stockee localement (DPAPI).",
-    "url":  "https://github.com/KI-GEST/KI-Convert/releases/download/v2.t/KiConvert-delta-v2.t.zip",
-    "sha256":  "CAE016354DF3FBAC7DBDADBF4594565B27AF9216337A67B1DD6B17B82EE10E21",
+    "notes":  "Remplacement de Pixabay par Cloudflare Workers AI pour la generation d images (flux-1-schnell), apercu/telechargement, identifiants stockes en DPAPI.",
+    "url":  "https://github.com/KI-GEST/KI-Convert/releases/download/v2.u/KiConvert-delta-v2.u.zip",
+    "sha256":  "D3EBC727ADAF27E659D49FDE79E19CFCCE200B36169E1C8594DBEDDC28F15E02",
     "files":  [
                   {
-                      "sha256":  "EBC354300CE5052760947D1C072897664D70641F33F85A667FD2DF64C0C92EFF",
+                      "sha256":  "969560F2B2143B5F9D0B9EFF272F6EDDEF248944A4D8C96010B00199FAEB8B1E",
                       "name":  "KiConvert.exe"
                   },
                   {
