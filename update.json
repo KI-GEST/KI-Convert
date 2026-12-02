@@ -1,13 +1,13 @@
 {
-    "version":  "2.u",
-    "tag":  "v2.u",
+    "version":  "2.v",
+    "tag":  "v2.v",
     "date":  "2026-12-02",
-    "notes":  "Remplacement de Pixabay par Cloudflare Workers AI pour la generation d images (flux-1-schnell), apercu/telechargement, identifiants stockes en DPAPI.",
-    "url":  "https://github.com/KI-GEST/KI-Convert/releases/download/v2.u/KiConvert-delta-v2.u.zip",
-    "sha256":  "D3EBC727ADAF27E659D49FDE79E19CFCCE200B36169E1C8594DBEDDC28F15E02",
+    "notes":  "Menu contextuel active par defaut. Parametres Cloudflare/OpenRouter preconfigures par defaut pour les nouveaux postes.",
+    "url":  "https://github.com/KI-GEST/KI-Convert/releases/download/v2.v/KiConvert-delta-v2.v.zip",
+    "sha256":  "A4BF1B22811C417D60BFE4E3DDBFC4006A9124C6A2FE31442FD125E099FC61A0",
     "files":  [
                   {
-                      "sha256":  "969560F2B2143B5F9D0B9EFF272F6EDDEF248944A4D8C96010B00199FAEB8B1E",
+                      "sha256":  "DFD22FE771BBEF5F7E7FADA1EDE5AC4B6C092148C43098C83D7B26BF4768443E",
                       "name":  "KiConvert.exe"
                   },
                   {
