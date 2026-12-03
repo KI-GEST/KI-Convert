@@ -2,12 +2,12 @@
     "version":  "2.w",
     "tag":  "v2.w",
     "date":  "2026-12-03",
-    "notes":  "IA reformulation robuste (repli Gonka, double essai de style), Gemini pour la generation d\u0027images et le chat, cles API embarquees (Groq, Gonka, Gemini, Cloudflare, OpenRouter), Groq fournisseur IA par defaut.",
+    "notes":  "IA reformulation robuste, Gemini (chat et images), cles embarquees, Groq par defaut, correction du changement de fournisseur IA (clé rechargee).",
     "url":  "https://github.com/KI-GEST/KI-Convert/releases/download/v2.w/KiConvert-delta-v2.w.zip",
-    "sha256":  "15CA082F8A51AE2866A866E86F41DFF7BEE0E15C2BBB4F703000E465BF48474D",
+    "sha256":  "6B050FC06A16C97F9A885D3F88B066A5259229921BBC264431AA2F0163A5D7A6",
     "files":  [
                   {
-                      "sha256":  "70E0B4D9E477E082BE4D96CA0F1D0F3E808332875FAFFDAFE35ABE8A41A3FDC9",
+                      "sha256":  "AA8BB6D4D0E75BA6B94C113C646FFA123DF98AF2825142EDCA83B20448B0FE0C",
                       "name":  "KiConvert.exe"
                   },
                   {
