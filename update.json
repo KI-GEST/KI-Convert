@@ -1,13 +1,13 @@
 {
-    "version":  "2.y",
-    "tag":  "v2.y",
+    "version":  "2.z",
+    "tag":  "v2.z",
     "date":  "2026-12-03",
-    "notes":  "Reformulation IA robuste (repli Gonka, double essai), generateur d\u0027images Gemini et onglet Docs (recherche et telechargement gratuit de livres PDF/EPUB), cles embarquees, Groq par defaut. Mise a jour obligatoire : installation automatique sans confirmation. — Mise a jour obligatoire (installation automatique).",
-    "url":  "https://github.com/KI-GEST/KI-Convert/releases/download/v2.y/KiConvert-delta-v2.y.zip",
-    "sha256":  "9776880E5DF57098EE9C2C4503BFEB20F0F9208BBBBF670C1562264CDC47A296",
+    "notes":  "Onglet Docs : documents telechargeables en tete de liste, filtre des scans reserve au prêt numerique archive.org, bouton Lire en ligne, mise en page corrigee. Mise a jour obligatoire.",
+    "url":  "https://github.com/KI-GEST/KI-Convert/releases/download/v2.z/KiConvert-delta-v2.z.zip",
+    "sha256":  "AC121571A6D06D80540887C27903E6F9BA5E89A2B44122C61241E4A1D11E460F",
     "files":  [
                   {
-                      "sha256":  "7172FC0774703835E8429054CF2727E382D8C7E722CF799EA4CB0E5DE961E885",
+                      "sha256":  "520C4C6984B02981495746F292C8FFBD3BC81DB03154A490B2DE78675A89A869",
                       "name":  "KiConvert.exe"
                   },
                   {
