@@ -13,7 +13,7 @@ KiConvert est un logiciel Windows tout-en-un pour travailler vos documents et vo
 - **Convertir** : PDF, DOCX, TXT, HTML, MD, ODT, RTF, XLS, XLSX, CSV, PNG, JPG, BMP et TIFF. Détection du type réel du fichier et choix du format de sortie.
 - **Traduire** : textes et documents complets (DOCX, PDF, TXT, MD, HTML) avec confirmation avant l’envoi.
 - **Corriger** : correcteur d’orthographe Windows intégré, avec suggestions et règles de grammaire françaises. Fonctionne hors ligne.
-- **Discuter avec une IA** : assistant DeepSeek en mode local (llama.cpp, sans fenêtre via le service Windows `KiConvertAI`), Ollama ou OpenRouter. Le mode local fonctionne hors ligne après le premier téléchargement.
+- **Discuter avec une IA** : assistant DeepSeek en mode local (llama.cpp, sans fenêtre : un serveur local est lancé par KiConvert comme processus enfant, sans service Windows), Ollama ou OpenRouter. Le mode local fonctionne hors ligne après le premier téléchargement.
 - **Reformuler** : texte plus clair, fluide, concis ou formel, traité localement.
 - **Presse-papiers** et **menu circulaire** : outils rapides pour convertir, traduire et ouvrir vos fichiers.
 
