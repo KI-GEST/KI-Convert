@@ -2,12 +2,12 @@
     "version":  "2.z",
     "tag":  "v2.z",
     "date":  "2026-12-03",
-    "notes":  "Onglet Docs : documents telechargeables en tete de liste, filtre des scans reserve au prêt numerique archive.org, bouton Lire en ligne, mise en page corrigee. Mise a jour obligatoire.",
+    "notes":  "Recherche de documents enrichie : sources Open Library, Google Books, Gutenberg et Internet Archive avec variantes de requete, filtre pret numerique, bouton Lire en ligne et mise en page corrigee. Mise a jour obligatoire.",
     "url":  "https://github.com/KI-GEST/KI-Convert/releases/download/v2.z/KiConvert-delta-v2.z.zip",
-    "sha256":  "AC121571A6D06D80540887C27903E6F9BA5E89A2B44122C61241E4A1D11E460F",
+    "sha256":  "5FCD6E12A838F9CC15786592DB16DE2CBA1687960F3CE3C8CC510A8829E99270",
     "files":  [
                   {
-                      "sha256":  "520C4C6984B02981495746F292C8FFBD3BC81DB03154A490B2DE78675A89A869",
+                      "sha256":  "6F0FB33EE3240FE4DFE251F68BDFC1FB6539523B8ABBA9891B853263EECE6B0C",
                       "name":  "KiConvert.exe"
                   },
                   {
