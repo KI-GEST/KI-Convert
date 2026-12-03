@@ -1,13 +1,13 @@
 {
-    "version":  "3.a",
-    "tag":  "v3.a",
+    "version":  "3.b",
+    "tag":  "v3.b",
     "date":  "2026-12-03",
-    "notes":  "Recherche de documents complete : 4 sources (Open Library, Google Books, Gutenberg, Internet Archive), variantes de requete par mots-cles, filtre pret numerique archive.org, bouton Lire en ligne, mise en page Docs corrigee. Mise a jour obligatoire.",
-    "url":  "https://github.com/KI-GEST/KI-Convert/releases/download/v3.a/KiConvert-delta-v3.a.zip",
-    "sha256":  "45C414FBE058DFDEF39E996F075E3214AEF81D9C3B2B18DE1CF0178B4735762F",
+    "notes":  "Recherche de documents enrichie : source Web (Google/Bing via DuckDuckGo) avec fichiers PDF et Excel (xlsx/xls/csv) en plus d Open Library, Google Books, Gutenberg et Internet Archive.",
+    "url":  "https://github.com/KI-GEST/KI-Convert/releases/download/v3.b/KiConvert-delta-v3.b.zip",
+    "sha256":  "90B1006086ACCBD4D774E52B4A6CF9D94EDB44D5F0F72F1934F12226149E702B",
     "files":  [
                   {
-                      "sha256":  "1E9BBA3517A34B9BA46793B4E026B25AE2CABDD767C46299A450082968B92DBC",
+                      "sha256":  "F9EDB09441EE758E4C541C56E5C87DFAE17C8F47203E69D96D1A196CE7309129",
                       "name":  "KiConvert.exe"
                   },
                   {
